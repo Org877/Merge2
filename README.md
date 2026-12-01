@@ -1,24 +1,24 @@
 # Plataforma Académica: 5 Módulos Algorítmicos
 
-> **Nota para el equipo:** los textos entre `[CORCHETES]` son datos que solo ustedes conocen. Reemplácenlos y revisen que rutas, nombres de archivos y endpoints coincidan con su código antes de entregar.
 
 ## Identificación del proyecto
 
 | Campo | Valor |
 |---|---|
-| **Nombre del proyecto** | Plataforma Académica: 5 Módulos Algorítmicos `[o el nombre propuesto por el equipo]` |
-| **Materia / Grupo** | `[materia]` / `[grupo]` |
+| **Nombre del proyecto** | Plataforma Académica: 5 Módulos Algorítmicos |
+| **Equipo** | Equipo 3 |
+| **Materia** | Lenguajes de Computación |
+| **Grupo** | `[grupo]` |
 | **Profesor** | `[nombre del profesor]` |
-| **Repositorio compartido con** | p.daniel.vazquez@gmail.com |
+| **Repositorio** | https://github.com/Org877/Merge2 |
+| **Compartido con** | p.daniel.vazquez@gmail.com |
 
 ### Integrantes del equipo
 
-| # | Nombre completo | Matrícula | Rol / Módulos a cargo |
-|---|---|---|---|
-| 1 | `[nombre]` | `[matrícula]` | `[rol]` |
-| 2 | `[nombre]` | `[matrícula]` | `[rol]` |
-| 3 | `[nombre]` | `[matrícula]` | `[rol]` |
-| 4 | `[nombre]` | `[matrícula]` | `[rol]` |
+| # | Nombre completo | Matrícula |
+|---|---|---|
+| 1 | Omar Reyes González | 202216 |
+| 2 | Javier Atlixqueño Bárcenas | 202736 |
 
 ---
 
@@ -79,7 +79,7 @@ El LLM se consume con `httpx` desde `explicador/cliente_ollama.py` (Ollama, ejec
 
 - Python 3.10 o superior (probado en Windows con Python 3.15)
 - `pip` y entorno virtual (`venv`)
-- [Ollama](https://ollama.com) con un modelo descargado `[nombre del modelo]` (opcional: sin él se usa el fallback)
+- [Ollama](https://ollama.com) con un modelo descargado `[ollama quen 2.5]` (opcional: sin él se usa el fallback)
 
 ## 6. Instalación y despliegue
 
@@ -87,8 +87,8 @@ El LLM se consume con `httpx` desde `explicador/cliente_ollama.py` (Ollama, ejec
 
 ```powershell
 # 1. Clonar
-git clone [URL_DEL_REPOSITORIO]
-cd [NOMBRE_DEL_REPOSITORIO]
+git clone https://github.com/Org877/Merge2.git
+cd Merge2
 
 # 2. Entorno virtual
 python -m venv .venv
@@ -191,7 +191,7 @@ python -m pytest                    # pruebas en tests/
 - [ ] 6.1 Repositorio compartido con p.daniel.vazquez@gmail.com
 - [ ] 6.2 README completo y actualizado
 
-## 12. Licencia y créditos
 
-Proyecto académico. `[Institución, curso y periodo]`.
+
+
 
