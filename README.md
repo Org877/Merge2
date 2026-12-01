@@ -8,8 +8,7 @@
 | **Nombre del proyecto** | Plataforma Académica: 5 Módulos Algorítmicos |
 | **Equipo** | Equipo 3 |
 | **Materia** | Lenguajes de Computación |
-| **Grupo** | `[grupo]` |
-| **Profesor** | `[nombre del profesor]` |
+| **Profesor** | `[Paulo Daniel Vazquez Mora]` |
 | **Repositorio** | https://github.com/Org877/Merge2 |
 | **Compartido con** | p.daniel.vazquez@gmail.com |
 
